@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Kalkulator Digital</h1>
+
+    <!-- Tampilan Hasil -->
+    <section class="layar-hasil">
+      <h3>Hasil Perhitungan</h3>
+      <output id="hasil">0000 (0)</output>
+
+      <div class="detail-biner">
+        <p>Proses Biner</p>
+        <output id="prosesBiner">0000</output>
+
+        <p>Carry / Borrow</p>
+        <output id="carry">0</output>
+      </div>
+    </section>
+
+    <!-- Input Angka -->
+    <div class="baris">
+      <label>Angka A
+        <input type="number" id="a"
+          min="0" max="15" value="9">
+      </label>
+
+      <label>Angka B
+        <input type="number" id="b"
+          min="0" max="15" value="5">
+      </label>
+    </div>
+
+    <!-- Pilihan Operasi -->
+    <label>Pilih operasi
+      <select id="operasi">
+        <option value="tambah">Penjumlahan (+)</option>
+        <option value="kurang">Pengurangan (-)</option>
+        <option value="and">AND</option>
+        <option value="or">OR</option>
+        <option value="xor">XOR</option>
+      </select>
+    </label>
+
+    <button id="simpan">Hitung</button>
+    <button id="reset">Reset</button>
+
+    <!-- Register Penyimpan -->
+    <section class="register">
+      <h3>Register Penyimpan</h3>
+      <output id="register">Belum ada data</output>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

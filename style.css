@@ -1,0 +1,132 @@
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #edf1f7;
+  font-family: "Segoe UI", sans-serif;
+  color: #1c2541;
+}
+
+main {
+  width: min(400px, 92vw);
+  display: grid;
+  gap: 14px;
+  padding: 24px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px #1c254126;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* Tampilan hasil */
+.layar-hasil {
+  padding: 18px 16px;
+  border-radius: 12px;
+  background: #1c2541;
+  color: #7df9c1;
+  text-align: center;
+  display: grid;
+  gap: 10px;
+}
+
+.layar-hasil h3,
+.register h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+#hasil {
+  font: 26px Consolas, monospace;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.detail-biner {
+  display: grid;
+  gap: 6px;
+  border-top: 1px solid #46516d;
+  padding-top: 10px;
+}
+
+.detail-biner p {
+  margin: 0;
+  font-size: 13px;
+  color: #b9c7df;
+}
+
+.detail-biner output {
+  font: 18px Consolas, monospace;
+}
+
+/* Input angka */
+.baris {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #c5cee8;
+}
+
+/* Tombol */
+button {
+  border: 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#simpan {
+  background: #3a5bd9;
+  color: white;
+}
+
+#reset {
+  background: #e8eefc;
+  color: #1c2541;
+}
+
+button:hover {
+  filter: brightness(0.93);
+}
+
+/* Register */
+.register {
+  padding: 14px;
+  background: #f1f4fc;
+  border-radius: 10px;
+  display: grid;
+  gap: 8px;
+  text-align: center;
+}
+
+#register {
+  font: 18px Consolas, monospace;
+  font-weight: bold;
+  color: #3a5bd9;
+}
+
+@media (max-width: 400px) {
+  main {
+    padding: 18px;
+  }
+}
